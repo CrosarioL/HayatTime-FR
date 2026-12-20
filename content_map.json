@@ -1,6 +1,14 @@
 {
- "hayattime_fr_claim1_tribunal.mp4": {
-  "idea": "Claim 1 tribunal",
-  "format": "tribunal"
- }
+  "hayattime_fr_claim1_tribunal.mp4": {
+    "idea": "Claim 1 tribunal",
+    "format": "tribunal"
+  },
+  "hayattime_fr_claim_2_tribunal.mp4": {
+    "idea": "Claim 2: the Quran copied the Bible",
+    "format": "Tribunal"
+  },
+  "hayattime_fr_clothes_dua.mp4": {
+    "idea": "Clothes dua",
+    "format": "Dua animation"
+  }
 }
