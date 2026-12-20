@@ -1,6 +1,6 @@
 {
  "brand": "HayatTime France",
- "updated": "2026-12-20T18:49:57Z",
+ "updated": "2026-12-20T21:54:00Z",
  "slots_utc": [
   "10:47",
   "16:47",
@@ -91,21 +91,21 @@
  },
  "audience": {
   "last_7_days": {
-   "views": 7,
+   "views": 10,
    "views/follow_type": {
-    "FOLLOWER": 5,
-    "NON_FOLLOWER": 2
+    "NON_FOLLOWER": 5,
+    "FOLLOWER": 5
    },
    "views/media_product_type": {
-    "REEL": 7
+    "REEL": 10
    },
-   "reach": 3,
+   "reach": 4,
    "reach/follow_type": {
-    "FOLLOWER": 1,
-    "NON_FOLLOWER": 2
+    "NON_FOLLOWER": 3,
+    "FOLLOWER": 1
    },
    "reach/media_product_type": {
-    "REEL": 3
+    "REEL": 4
    },
    "accounts_engaged": 3,
    "total_interactions": 5,
@@ -186,16 +186,16 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhLlTgBBeCx/",
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "reels_skip_rate": 0,
-    "avg_watch_time_s": 0.0,
-    "video_view_total_time_s": 0.0
+    "reels_skip_rate": 100,
+    "avg_watch_time_s": 0.3,
+    "video_view_total_time_s": 0.3
    },
    "facebook": {
     "ok": true,
@@ -214,16 +214,16 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhLajJahOii/",
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "reels_skip_rate": 0,
-    "avg_watch_time_s": 0.0,
-    "video_view_total_time_s": 0.0
+    "reels_skip_rate": 100,
+    "avg_watch_time_s": 0.5,
+    "video_view_total_time_s": 0.5
    },
    "facebook": {
     "ok": true,
@@ -242,16 +242,16 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhK0KXngFa9/",
-    "views": 7,
-    "reach": 3,
+    "views": 8,
+    "reach": 4,
     "likes": 3,
     "comments": 2,
     "shares": 0,
     "saved": 0,
     "total_interactions": 6,
-    "reels_skip_rate": 25,
-    "avg_watch_time_s": 42.6,
-    "video_view_total_time_s": 213.3
+    "reels_skip_rate": 20,
+    "avg_watch_time_s": 36.2,
+    "video_view_total_time_s": 217.1
    },
    "facebook": {
     "ok": true,
