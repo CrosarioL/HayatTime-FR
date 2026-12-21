@@ -1,13 +1,13 @@
 {
-  "name": "HayatTime France",
-  "ig_user_id": "17841423523986318",
-  "fb_page_id": "",
-  "trials": false,
-  "facebook": false,
-  "fb_stories": false,
-  "tiktok": {
-    "mode": "studio",
-    "privacy": "SELF_ONLY",
-    "cta": "Télécharge HayatTime gratuitement, lien dans la bio 🔗"
-  }
+ "name": "HayatTime France",
+ "ig_user_id": "17841423523986318",
+ "fb_page_id": "1449283098279417",
+ "trials": false,
+ "facebook": false,
+ "fb_stories": false,
+ "tiktok": {
+  "mode": "studio",
+  "privacy": "SELF_ONLY",
+  "cta": "Télécharge HayatTime gratuitement, lien dans la bio 🔗"
+ }
 }
