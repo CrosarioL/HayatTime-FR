@@ -1,6 +1,6 @@
 {
  "brand": "HayatTime France",
- "updated": "2026-12-21T01:37:12Z",
+ "updated": "2026-12-21T06:13:10Z",
  "slots_utc": [
   "10:47",
   "16:47",
@@ -18,7 +18,7 @@
  "platforms": {
   "instagram": true,
   "trials": false,
-  "facebook": false,
+  "facebook": true,
   "tiktok": "STUDIO",
   "tiktok_scheduled": 0
  },
@@ -89,7 +89,7 @@
    },
    {
     "date": "2026-12-20",
-    "views": 12
+    "views": 14
    }
   ],
   "facebook": [
@@ -213,21 +213,21 @@
  },
  "audience": {
   "last_7_days": {
-   "views": 12,
+   "views": 14,
    "views/follow_type": {
-    "NON_FOLLOWER": 7,
-    "FOLLOWER": 5
+    "NON_FOLLOWER": 8,
+    "FOLLOWER": 6
    },
    "views/media_product_type": {
-    "REEL": 12
+    "REEL": 14
    },
-   "reach": 6,
+   "reach": 7,
    "reach/follow_type": {
-    "NON_FOLLOWER": 5,
-    "FOLLOWER": 1
+    "FOLLOWER": 1,
+    "NON_FOLLOWER": 6
    },
    "reach/media_product_type": {
-    "REEL": 6
+    "REEL": 7
    },
    "accounts_engaged": 3,
    "total_interactions": 5,
@@ -308,7 +308,7 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhLlTgBBeCx/",
-    "views": 1,
+    "views": 2,
     "reach": 1,
     "likes": 0,
     "comments": 0,
@@ -316,8 +316,8 @@
     "saved": 0,
     "total_interactions": 0,
     "reels_skip_rate": 100,
-    "avg_watch_time_s": 0.3,
-    "video_view_total_time_s": 0.3
+    "avg_watch_time_s": 0.6,
+    "video_view_total_time_s": 1.3
    },
    "facebook": {
     "ok": true,
@@ -365,15 +365,15 @@
     "ok": true,
     "link": "https://www.instagram.com/reel/DhK0KXngFa9/",
     "views": 11,
-    "reach": 6,
+    "reach": 7,
     "likes": 3,
     "comments": 2,
     "shares": 0,
     "saved": 0,
     "total_interactions": 6,
-    "reels_skip_rate": 12.5,
-    "avg_watch_time_s": 30.6,
-    "video_view_total_time_s": 244.9
+    "reels_skip_rate": 25,
+    "avg_watch_time_s": 27.3,
+    "video_view_total_time_s": 245.6
    },
    "facebook": {
     "ok": true,
