@@ -1,18 +1,18 @@
 {
- "name": "HayatTime France",
- "ig_user_id": "17841423523986318",
- "fb_page_id": "1449283098279417",
- "trials": false,
- "facebook": true,
- "fb_stories": false,
- "tiktok": {
-  "mode": "studio",
-  "privacy": "SELF_ONLY",
-  "cta": "Télécharge HayatTime gratuitement, lien dans la bio 🔗"
- },
- "fb_link_line": "📲 Télécharge HayatTime sur l'App Store 👉 https://apps.apple.com/app/id6752973195",
- "fb_replace": {
-  "lien dans la bio 👆": "lien juste au-dessus 👆",
-  "lien dans la bio": "lien juste au-dessus"
- }
+  "name": "HayatTime France",
+  "ig_user_id": "17841423523986318",
+  "fb_page_id": "1449283098279417",
+  "trials": false,
+  "facebook": true,
+  "fb_stories": true,
+  "tiktok": {
+    "mode": "studio",
+    "privacy": "SELF_ONLY",
+    "cta": "Télécharge HayatTime gratuitement, lien dans la bio 🔗"
+  },
+  "fb_link_line": "📲 Télécharge HayatTime sur l'App Store 👉 https://apps.apple.com/app/id6752973195",
+  "fb_replace": {
+    "lien dans la bio 👆": "lien juste au-dessus 👆",
+    "lien dans la bio": "lien juste au-dessus"
+  }
 }
