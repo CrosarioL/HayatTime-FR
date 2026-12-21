@@ -33,10 +33,19 @@
  },
  {
   "file": "hayattime_fr_update_soon.jpg",
-  "status": "pending",
+  "status": "posted",
   "priority": 1,
   "sha": "9e7d11ba01936ecca5b5100f8de7325c8a02bc4142881e87a73c8b6f85c04927",
-  "added_at": "2026-12-21T09:59:53Z"
+  "added_at": "2026-12-21T09:59:53Z",
+  "results": {
+   "ig": {
+    "id": "18140800844507394"
+   },
+   "fb": {
+    "id": "2198928517679482"
+   }
+  },
+  "posted_at": "2026-12-21T18:49:53Z"
  },
  {
   "file": "hayattime_fr_android_soon.jpg",
