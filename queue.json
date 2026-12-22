@@ -90,7 +90,8 @@
   "comment": "",
   "status": "pending",
   "priority": 3,
-  "sha256": "3b03294c253d43906eee59db8166f31347af81d1c5b6ca4c589544fdf9ea8587"
+  "sha256": "3b03294c253d43906eee59db8166f31347af81d1c5b6ca4c589544fdf9ea8587",
+  "not_before": "2026-12-23T10:30:00Z"
  },
  {
   "file": "hayattime_fr_unanswered_dua_tribunal.mp4",
@@ -98,7 +99,8 @@
   "comment": "",
   "status": "pending",
   "priority": 3,
-  "sha256": "81fd4572530595dcd98a1aeb515badf2273efd92e2b4a65ea47fcc2607a253ad"
+  "sha256": "81fd4572530595dcd98a1aeb515badf2273efd92e2b4a65ea47fcc2607a253ad",
+  "not_before": "2026-12-23T16:30:00Z"
  },
  {
   "file": "hayattime_fr_dating_tribunal.mp4",
@@ -106,7 +108,8 @@
   "comment": "",
   "status": "pending",
   "priority": 3,
-  "sha256": "fa52ffb7ecadb825ac813b8cb9f148b3bbb77010fcb89f5472b4900c21752cf8"
+  "sha256": "fa52ffb7ecadb825ac813b8cb9f148b3bbb77010fcb89f5472b4900c21752cf8",
+  "not_before": "2026-12-24T10:30:00Z"
  },
  {
   "file": "hayattime_fr_unanswered_dua_3d_clay.mp4",
@@ -114,6 +117,7 @@
   "comment": "",
   "status": "pending",
   "priority": 3,
-  "sha256": "e05deeb85057a37cde3b48013dd0f32d4814d3fde1c2c5b6d80a9209df99e977"
+  "sha256": "e05deeb85057a37cde3b48013dd0f32d4814d3fde1c2c5b6d80a9209df99e977",
+  "not_before": "2026-12-24T16:30:00Z"
  }
 ]
