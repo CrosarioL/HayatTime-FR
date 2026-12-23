@@ -1,6 +1,6 @@
 {
  "brand": "HayatTime France",
- "updated": "2026-12-23T18:51:36Z",
+ "updated": "2026-12-23T23:30:10Z",
  "slots_utc": [
   "10:47",
   "16:47",
@@ -245,8 +245,8 @@
    },
    "reach": 124,
    "reach/follow_type": {
-    "NON_FOLLOWER": 123,
-    "FOLLOWER": 1
+    "FOLLOWER": 1,
+    "NON_FOLLOWER": 123
    },
    "reach/media_product_type": {
     "STORY": 1,
@@ -383,11 +383,11 @@
    "facebook": {
     "ok": true,
     "link": "https://www.facebook.com/reel/4589086741352309/",
-    "views": 0,
-    "fb_reels_total_plays": 0,
+    "views": 1,
+    "fb_reels_total_plays": 1,
     "fb_reels_replay_count": 0,
-    "avg_time_watched_s": 0.0,
-    "view_time_s": 0.0,
+    "avg_time_watched_s": 0.4,
+    "view_time_s": 0.4,
     "post_video_followers": 0,
     "post_video_social_actions": {},
     "retention_pct": [],
