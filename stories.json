@@ -65,14 +65,18 @@
  },
  {
   "file": "hayattime_fr_update_live_search.jpg",
-  "status": "pending",
+  "status": "posted",
   "priority": 2,
   "sha": "dbf00f87bbac34236a297d3d41645fcb16ca1761d648385913fa5e16c8ed39d1",
   "added_at": "2026-12-23T04:03:24Z",
   "results": {
    "fb": {
     "id": "posted separately in Business Suite with link"
+   },
+   "ig": {
+    "id": "18148130692591740"
    }
-  }
+  },
+  "posted_at": "2026-12-23T04:04:31Z"
  }
 ]
