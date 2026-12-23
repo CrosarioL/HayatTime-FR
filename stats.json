@@ -1,6 +1,6 @@
 {
  "brand": "HayatTime France",
- "updated": "2026-12-22T23:32:07Z",
+ "updated": "2026-12-23T04:06:42Z",
  "slots_utc": [
   "10:47",
   "16:47",
@@ -74,10 +74,6 @@
  "account_views": {
   "instagram": [
    {
-    "date": "2026-12-08",
-    "views": 0
-   },
-   {
     "date": "2026-12-09",
     "views": 0
    },
@@ -128,13 +124,13 @@
    {
     "date": "2026-12-21",
     "views": 5
+   },
+   {
+    "date": "2026-12-22",
+    "views": 6
    }
   ],
   "facebook": [
-   {
-    "date": "2026-12-08",
-    "views": 0
-   },
    {
     "date": "2026-12-09",
     "views": 0
@@ -186,14 +182,14 @@
    {
     "date": "2026-12-21",
     "views": 2
+   },
+   {
+    "date": "2026-12-22",
+    "views": 1
    }
   ],
   "facebook_metric": "page_media_view",
   "facebook_follows": [
-   {
-    "date": "2026-12-08",
-    "follows": 0
-   },
    {
     "date": "2026-12-09",
     "follows": 0
@@ -245,20 +241,24 @@
    {
     "date": "2026-12-21",
     "follows": 0
+   },
+   {
+    "date": "2026-12-22",
+    "follows": 0
    }
   ],
   "facebook_follows_metric": "page_daily_follows_unique"
  },
  "audience": {
   "last_7_days": {
-   "views": 20,
+   "views": 25,
    "views/follow_type": {
     "NON_FOLLOWER": 8,
-    "FOLLOWER": 12
+    "FOLLOWER": 17
    },
    "views/media_product_type": {
     "STORY": 2,
-    "REEL": 18
+    "REEL": 23
    },
    "reach": 7,
    "reach/follow_type": {
@@ -349,25 +349,25 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhRCJ90B1c8/",
-    "views": 1,
-    "reach": 0,
+    "views": 6,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
     "reels_skip_rate": 0,
-    "avg_watch_time_s": 5.0,
-    "video_view_total_time_s": 5.0
+    "avg_watch_time_s": 22.0,
+    "video_view_total_time_s": 43.9
    },
    "facebook": {
     "ok": true,
     "link": "https://www.facebook.com/reel/1565689115398396/",
-    "views": 0,
-    "fb_reels_total_plays": 0,
+    "views": 1,
+    "fb_reels_total_plays": 1,
     "fb_reels_replay_count": 0,
-    "avg_time_watched_s": 0.0,
-    "view_time_s": 0.0,
+    "avg_time_watched_s": 0.8,
+    "view_time_s": 0.8,
     "post_video_followers": 0,
     "post_video_social_actions": {},
     "retention_pct": [],
