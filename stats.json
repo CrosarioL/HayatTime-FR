@@ -1,6 +1,6 @@
 {
  "brand": "HayatTime France",
- "updated": "2026-12-24T23:14:39Z",
+ "updated": "2026-12-25T06:55:53Z",
  "slots_utc": [
   "10:47",
   "16:47",
@@ -35,10 +35,6 @@
  },
  "account_views": {
   "instagram": [
-   {
-    "date": "2026-12-10",
-    "views": 0
-   },
    {
     "date": "2026-12-11",
     "views": 0
@@ -90,13 +86,13 @@
    {
     "date": "2026-12-23",
     "views": 134
+   },
+   {
+    "date": "2026-12-24",
+    "views": 122
    }
   ],
   "facebook": [
-   {
-    "date": "2026-12-10",
-    "views": 0
-   },
    {
     "date": "2026-12-11",
     "views": 0
@@ -148,14 +144,14 @@
    {
     "date": "2026-12-23",
     "views": 1
+   },
+   {
+    "date": "2026-12-24",
+    "views": 3
    }
   ],
   "facebook_metric": "page_media_view",
   "facebook_follows": [
-   {
-    "date": "2026-12-10",
-    "follows": 0
-   },
    {
     "date": "2026-12-11",
     "follows": 0
@@ -207,29 +203,33 @@
    {
     "date": "2026-12-23",
     "follows": 0
+   },
+   {
+    "date": "2026-12-24",
+    "follows": 0
    }
   ],
   "facebook_follows_metric": "page_daily_follows_unique"
  },
  "audience": {
   "last_7_days": {
-   "views": 279,
+   "views": 281,
    "views/follow_type": {
-    "NON_FOLLOWER": 258,
-    "FOLLOWER": 21
+    "FOLLOWER": 21,
+    "NON_FOLLOWER": 260
    },
    "views/media_product_type": {
     "STORY": 4,
-    "REEL": 275
+    "REEL": 277
    },
-   "reach": 234,
+   "reach": 235,
    "reach/follow_type": {
-    "NON_FOLLOWER": 232,
+    "NON_FOLLOWER": 233,
     "FOLLOWER": 2
    },
    "reach/media_product_type": {
     "STORY": 1,
-    "REEL": 234
+    "REEL": 235
    },
    "accounts_engaged": 9,
    "total_interactions": 11,
@@ -422,16 +422,16 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhSc8vwAHfT/",
-    "views": 132,
-    "reach": 119,
+    "views": 133,
+    "reach": 120,
     "likes": 4,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 4,
-    "reels_skip_rate": 38.3,
-    "avg_watch_time_s": 18.3,
-    "video_view_total_time_s": 2195.7
+    "reels_skip_rate": 38.8,
+    "avg_watch_time_s": 18.2,
+    "video_view_total_time_s": 2197.4
    },
    "facebook": {
     "ok": true,
@@ -460,7 +460,7 @@
     "ok": true,
     "link": "https://www.instagram.com/reel/DhRCJ90B1c8/",
     "views": 6,
-    "reach": 1,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -570,16 +570,16 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhK0KXngFa9/",
-    "views": 12,
-    "reach": 7,
+    "views": 13,
+    "reach": 8,
     "likes": 3,
     "comments": 2,
     "shares": 0,
     "saved": 0,
     "total_interactions": 5,
-    "reels_skip_rate": 22.2,
-    "avg_watch_time_s": 25.5,
-    "video_view_total_time_s": 255.5
+    "reels_skip_rate": 30,
+    "avg_watch_time_s": 23.4,
+    "video_view_total_time_s": 257.3
    },
    "facebook": {
     "ok": true,
