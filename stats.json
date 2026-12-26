@@ -1,6 +1,6 @@
 {
  "brand": "HayatTime France",
- "updated": "2026-12-26T10:50:36Z",
+ "updated": "2026-12-26T13:41:21Z",
  "slots_utc": [
   "10:47",
   "16:47",
@@ -215,8 +215,8 @@
   "last_7_days": {
    "views": 284,
    "views/follow_type": {
-    "NON_FOLLOWER": 260,
-    "FOLLOWER": 24
+    "FOLLOWER": 24,
+    "NON_FOLLOWER": 260
    },
    "views/media_product_type": {
     "STORY": 4,
