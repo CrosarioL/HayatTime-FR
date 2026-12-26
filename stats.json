@@ -1,6 +1,6 @@
 {
  "brand": "HayatTime France",
- "updated": "2026-12-25T18:59:11Z",
+ "updated": "2026-12-26T06:35:06Z",
  "slots_utc": [
   "10:47",
   "16:47",
@@ -35,10 +35,6 @@
  },
  "account_views": {
   "instagram": [
-   {
-    "date": "2026-12-11",
-    "views": 0
-   },
    {
     "date": "2026-12-12",
     "views": 0
@@ -90,13 +86,13 @@
    {
     "date": "2026-12-24",
     "views": 122
+   },
+   {
+    "date": "2026-12-25",
+    "views": 3
    }
   ],
   "facebook": [
-   {
-    "date": "2026-12-11",
-    "views": 0
-   },
    {
     "date": "2026-12-12",
     "views": 0
@@ -148,14 +144,14 @@
    {
     "date": "2026-12-24",
     "views": 3
+   },
+   {
+    "date": "2026-12-25",
+    "views": 0
    }
   ],
   "facebook_metric": "page_media_view",
   "facebook_follows": [
-   {
-    "date": "2026-12-11",
-    "follows": 0
-   },
    {
     "date": "2026-12-12",
     "follows": 0
@@ -207,6 +203,10 @@
    {
     "date": "2026-12-24",
     "follows": 0
+   },
+   {
+    "date": "2026-12-25",
+    "follows": 0
    }
   ],
   "facebook_follows_metric": "page_daily_follows_unique"
@@ -215,8 +215,8 @@
   "last_7_days": {
    "views": 284,
    "views/follow_type": {
-    "FOLLOWER": 24,
-    "NON_FOLLOWER": 260
+    "NON_FOLLOWER": 260,
+    "FOLLOWER": 24
    },
    "views/media_product_type": {
     "STORY": 4,
