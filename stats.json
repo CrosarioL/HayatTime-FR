@@ -1,6 +1,6 @@
 {
  "brand": "HayatTime France",
- "updated": "2026-12-27T10:50:36Z",
+ "updated": "2026-12-27T13:56:17Z",
  "slots_utc": [
   "10:47",
   "16:47",
@@ -213,13 +213,13 @@
  },
  "audience": {
   "last_7_days": {
-   "views": 270,
+   "views": 273,
    "views/follow_type": {
-    "NON_FOLLOWER": 252,
-    "FOLLOWER": 18
+    "FOLLOWER": 18,
+    "NON_FOLLOWER": 255
    },
    "views/media_product_type": {
-    "REEL": 266,
+    "REEL": 269,
     "STORY": 4
    },
    "reach": 230,
@@ -311,16 +311,16 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhVq9rrB5qT/",
-    "views": 2,
-    "reach": 1,
+    "views": 3,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "reels_skip_rate": 0,
-    "avg_watch_time_s": 68.6,
-    "video_view_total_time_s": 68.6
+    "reels_skip_rate": 50,
+    "avg_watch_time_s": 34.7,
+    "video_view_total_time_s": 69.4
    },
    "facebook": {
     "ok": true,
@@ -348,16 +348,16 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhVBvWeu4Lx/",
-    "views": 120,
-    "reach": 111,
+    "views": 121,
+    "reach": 112,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 2,
-    "reels_skip_rate": 71.6,
-    "avg_watch_time_s": 12.6,
-    "video_view_total_time_s": 1372.1
+    "reels_skip_rate": 71.8,
+    "avg_watch_time_s": 12.5,
+    "video_view_total_time_s": 1372.7
    },
    "facebook": {
     "ok": true,
@@ -385,16 +385,16 @@
    "instagram": {
     "ok": true,
     "link": "https://www.instagram.com/reel/DhTGM4pBpMO/",
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "total_interactions": 0,
-    "reels_skip_rate": 0,
-    "avg_watch_time_s": 52.9,
-    "video_view_total_time_s": 52.9
+    "reels_skip_rate": 50,
+    "avg_watch_time_s": 26.7,
+    "video_view_total_time_s": 53.5
    },
    "facebook": {
     "ok": true,
