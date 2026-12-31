@@ -1,12 +1,12 @@
 {
  "brand": "HayatTime France",
- "updated": "2026-12-31T16:50:30Z",
+ "updated": "2026-12-31T18:50:49Z",
  "slots_utc": [
   "10:47",
   "16:47",
   "18:47"
  ],
- "last_slot": "2026-12-31T16:47",
+ "last_slot": "2026-12-31T18:47",
  "queue": {
   "pending": 0,
   "posted": 8,
@@ -582,11 +582,11 @@
    "facebook": {
     "ok": true,
     "link": "https://www.facebook.com/reel/1143355148695258/",
-    "views": 1,
-    "fb_reels_total_plays": 1,
+    "views": 2,
+    "fb_reels_total_plays": 2,
     "fb_reels_replay_count": 0,
-    "avg_time_watched_s": 1.9,
-    "view_time_s": 1.9,
+    "avg_time_watched_s": 1.1,
+    "view_time_s": 2.1,
     "post_video_followers": 0,
     "post_video_social_actions": {},
     "retention_pct": [],
