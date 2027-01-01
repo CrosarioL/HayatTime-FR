@@ -1,12 +1,12 @@
 {
  "brand": "HayatTime France",
- "updated": "2027-01-01T07:34:49Z",
+ "updated": "2027-01-01T10:50:28Z",
  "slots_utc": [
   "10:47",
   "16:47",
   "18:47"
  ],
- "last_slot": "2026-12-31T18:47",
+ "last_slot": "2027-01-01T10:47",
  "queue": {
   "pending": 0,
   "posted": 8,
@@ -213,13 +213,12 @@
  },
  "audience": {
   "last_7_days": {
-   "views": 7,
+   "views": 4,
    "views/follow_type": {
-    "FOLLOWER": 3,
     "NON_FOLLOWER": 4
    },
    "views/media_product_type": {
-    "REEL": 7
+    "REEL": 4
    },
    "reach": 3,
    "reach/follow_type": {
