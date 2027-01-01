@@ -1,6 +1,6 @@
 {
  "brand": "HayatTime France",
- "updated": "2026-12-31T20:11:31Z",
+ "updated": "2027-01-01T07:34:49Z",
  "slots_utc": [
   "10:47",
   "16:47",
@@ -35,10 +35,6 @@
  },
  "account_views": {
   "instagram": [
-   {
-    "date": "2026-12-17",
-    "views": 0
-   },
    {
     "date": "2026-12-18",
     "views": 0
@@ -90,13 +86,13 @@
    {
     "date": "2026-12-30",
     "views": 0
+   },
+   {
+    "date": "2026-12-31",
+    "views": 0
    }
   ],
   "facebook": [
-   {
-    "date": "2026-12-17",
-    "views": 0
-   },
    {
     "date": "2026-12-18",
     "views": 0
@@ -148,14 +144,14 @@
    {
     "date": "2026-12-30",
     "views": 0
+   },
+   {
+    "date": "2026-12-31",
+    "views": 2
    }
   ],
   "facebook_metric": "page_media_view",
   "facebook_follows": [
-   {
-    "date": "2026-12-17",
-    "follows": 0
-   },
    {
     "date": "2026-12-18",
     "follows": 0
@@ -206,6 +202,10 @@
    },
    {
     "date": "2026-12-30",
+    "follows": 0
+   },
+   {
+    "date": "2026-12-31",
     "follows": 0
    }
   ],
@@ -434,15 +434,57 @@
    "facebook": {
     "ok": true,
     "link": "https://www.facebook.com/reel/4589086741352309/",
-    "views": 1,
-    "fb_reels_total_plays": 1,
+    "views": 2,
+    "fb_reels_total_plays": 2,
     "fb_reels_replay_count": 0,
-    "avg_time_watched_s": 0.4,
-    "view_time_s": 0.4,
+    "avg_time_watched_s": 17.8,
+    "view_time_s": 35.6,
     "post_video_followers": 0,
     "post_video_social_actions": {},
-    "retention_pct": [],
-    "likes": 0
+    "retention_pct": [
+     100,
+     100,
+     100,
+     100,
+     100,
+     100,
+     100,
+     100,
+     100,
+     100,
+     100,
+     100,
+     100,
+     100,
+     100,
+     100,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "likes": 1
    }
   },
   {
